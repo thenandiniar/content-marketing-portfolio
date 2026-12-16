@@ -98,3 +98,7 @@ Sources checked 16 Dec 2026. Competitor and keyword research remain open.
 - The one-page resume uses the confirmed UVCE, AI & ML, class of 2027, and 7.5 CGPA details. The PDF text is selectable. Screenshots, posters, setup notes, interview notes, and an architecture diagram are in the release.
 - A local Git repository is prepared. Public GitHub and GitHub Pages publication were approved. The repository was created privately, pushed, and switched to public with approval. GitHub Pages was enabled and the resume now carries the live links and source links.
 
+
+## Studio visual update
+
+The public studio now uses a true-black workspace, colorful module rows, animated accents with reduced-motion support, and direct links to its sections. The portfolio still uses its light theme. The campaign, portfolio, and studio are served from one GitHub Pages release.

@@ -2,7 +2,7 @@ const stages = ['Idea', 'Research', 'Drafting', 'Editing', 'Review', 'Scheduled'
 const platforms = ['Instagram', 'YouTube', 'LinkedIn', 'Other'];
 
 const sections = {
-  dashboard: { title: 'Dashboard', description: 'Pipeline counts are calculated from your saved content ideas.' },
+  dashboard: { title: 'Dashboard', description: 'Browse the workspace or see where your content stands.' },
   research: { title: 'Topic & trend research', description: 'Add sources and your observations manually.', fields: [
     ['title', 'Topic or trend'], ['source', 'Source URL', 'url'], ['date', 'Observed on', 'date'], ['notes', 'Findings', 'textarea'],
   ] },
@@ -235,14 +235,35 @@ function recordView(key, fields) {
   view.append(filter, results);
 }
 
+const moduleGroups = [
+  ['Explore', [['research', 'Topics and trends'], ['competitors', 'Market examples'], ['audience', 'Audience insights']]],
+  ['Create and publish', [['ideas', 'Content pipeline'], ['writing', 'Draft and revise'], ['editing', 'Plan the edit'], ['assets', 'Catalog production files'], ['seo', 'Prepare publishing copy'], ['calendar', 'See publish dates']]],
+  ['Measure and share', [['analytics', 'Record actual metrics'], ['reports', 'Export production reports']]],
+];
+
 function dashboard() {
+  for (const [title, modules] of moduleGroups) {
+    const group = element('section', null, 'module-group');
+    const row = element('div', null, 'module-row');
+    for (const [index, [key, subtitle]] of modules.entries()) {
+      const link = element('a', null, 'module-card tone-' + (index % 5));
+      link.href = '#' + key;
+      link.append(element('strong', sections[key].title), element('span', subtitle + ' →'));
+      row.append(link);
+    }
+    group.append(element('h3', title), row);
+    view.append(group);
+  }
+
+  const pipeline = element('section', null, 'pipeline');
   const summary = element('div', null, 'grid');
   for (const stage of stages) {
     const card = element('article', null, 'card');
-    card.append(element('h3', stage), element('p', String(rows('ideas').filter((row) => row.stage === stage).length)));
+    card.append(element('h4', stage), element('p', String(rows('ideas').filter((row) => row.stage === stage).length)));
     summary.append(card);
   }
-  view.append(summary);
+  pipeline.append(element('h3', 'Production pipeline'), summary);
+  view.append(pipeline);
 }
 
 function reportCsv() {
@@ -283,13 +304,8 @@ function render(message = '') {
 }
 
 for (const [key, config] of Object.entries(sections)) {
-  const item = button(config.title, () => {
-    section = key;
-    selectedId = null;
-    render();
-    heading.focus();
-  });
-  item.className = '';
+  const item = element('a', config.title);
+  item.href = '#' + key;
   item.dataset.section = key;
   navigation.append(item);
 }

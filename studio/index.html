@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
   <title>Content Marketing Studio | thenandiniar</title>
   <link rel="stylesheet" href="../portfolio/styles.css">
   <link rel="stylesheet" href="studio.css">
@@ -15,11 +16,15 @@
     <a href="../portfolio/index.html#projects">Back to portfolio</a>
   </header>
   <main id="main" class="wrap">
-    <section class="studio-intro">
+    <section class="studio-intro" aria-labelledby="studio-title">
+      <div class="studio-art" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="studio-intro-copy">
       <p class="label">Creator workspace</p>
-      <h1>Content Marketing Studio<span>.</span></h1>
-      <p class="lead">Plan, produce, and review content in one local workspace.</p>
+      <h1 id="studio-title">Content Marketing <span>Studio</span></h1>
+      <p class="lead">Research what matters, turn ideas into posts, and see what your content does.</p>
+      <div class="actions"><a class="button primary" href="#ideas">Open content ideas</a><a class="button outline" href="#calendar">View calendar</a></div>
       <p class="caption">Records stay in this browser. Export a backup before switching profiles or clearing browser data.</p>
+      </div>
     </section>
     <div class="studio-layout">
       <nav class="studio-nav" aria-label="Studio sections" id="navigation"></nav>
@@ -33,3 +38,4 @@
   </main>
 </body>
 </html>
+
