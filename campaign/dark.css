@@ -1,0 +1,22 @@
+:root { color-scheme:dark; background:#121317; color:#edf0f8; --line:#3e414a; --blue:#a8c7fa; }
+body { background:#121317; }
+.site-header { background:#17181d; }
+.brand .mark { background:conic-gradient(#7bacff 25%,#70cc9a 25% 50%,#ffcf74 50% 75%,#ff8b8a 75%); }
+:focus-visible { outline-color:#a8c7fa; }
+.skip { color:#14151a; }
+.hero .label, .label { color:#b4caff; }
+.hero h1 span { color:#a8c7fa; }
+.hero-feature { background:#20242e; border-color:#464e61; box-shadow:none; }
+.hero-art span:nth-child(1) { background:#8ab4f8; }
+.hero-art span:nth-child(2) { background:#81c995; }
+.hero-art span:nth-child(3) { background:#f28b82; }
+.hero-art span:nth-child(4) { background:#fdd663; }
+.button.primary { background:#acc8fd; border-color:#acc8fd; color:#111e34; }
+.button.outline { background:#16171d; color:#c4d6ff; border-color:#73809a; }
+.card { background:#202228; border-color:#42454f; }
+.card.campaign { background:#1c2a24; border-color:#39554a; }
+.card.studio { background:#1f2639; border-color:#414f71; }
+.campaign-shell th, .calendar-table th { background:#243451; color:#deebff; }
+.caption { color:#bec3d1; }
+.actions + .grid { margin-top:1.25rem; }
+.campaign-page .section > .card { margin-bottom:1.25rem; }

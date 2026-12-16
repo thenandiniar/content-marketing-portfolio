@@ -102,3 +102,7 @@ Sources checked 16 Dec 2026. Competitor and keyword research remain open.
 ## Studio visual update
 
 The public studio now uses a true-black workspace, colorful module rows, animated accents with reduced-motion support, and direct links to its sections. The portfolio still uses its light theme. The campaign, portfolio, and studio are served from one GitHub Pages release.
+
+## Editorial design update
+
+The studio now uses a true-black background and flat red poster panels with colored module cards. The Sprinto campaign uses a dark neutral theme with multicolor accents. The portfolio uses an editorial layout with display typography, campaign frames, and a real screenshot of the studio. The three projects keep their public GitHub Pages addresses.
