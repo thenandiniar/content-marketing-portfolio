@@ -29,3 +29,9 @@ GitHub Pages can serve the repository root from the default branch. The root pag
 | Portfolio | [Screenshot](docs/screenshots/portfolio.png) | [Poster](docs/posters/portfolio.png) |
 | Studio | [Screenshot](docs/screenshots/studio.png) | [Poster](docs/posters/studio.png) |
 | Sprinto campaign | [Screenshot](docs/screenshots/campaign.png) | [Poster](docs/posters/campaign.png) |
+
+## Live demos
+
+- [Portfolio](https://thenandiniar.github.io/content-marketing-portfolio/portfolio/)
+- [Content Marketing Studio](https://thenandiniar.github.io/content-marketing-portfolio/studio/)
+- [Sprinto campaign](https://thenandiniar.github.io/content-marketing-portfolio/campaign/)

@@ -96,4 +96,5 @@ Sources checked 16 Dec 2026. Competitor and keyword research remain open.
 
 - The colorful light portfolio refresh is built with reduced-motion support. The campaign now has dedicated sample pages, three SEO articles, a 30-query keyword map, ten LinkedIn posts, two newsletters, a case study, a 25-second silent promo with on-screen copy, and the 30-day calendar. Each studio section has a reusable URL fragment.
 - The one-page resume uses the confirmed UVCE, AI & ML, class of 2027, and 7.5 CGPA details. The PDF text is selectable. Screenshots, posters, setup notes, interview notes, and an architecture diagram are in the release.
-- A local Git repository is prepared. Public GitHub and GitHub Pages publication were approved. GitHub CLI device sign-in is currently required for the remote deployment.
+- A local Git repository is prepared. Public GitHub and GitHub Pages publication were approved. The repository was created privately, pushed, and switched to public with approval. GitHub Pages was enabled and the resume now carries the live links and source links.
+
