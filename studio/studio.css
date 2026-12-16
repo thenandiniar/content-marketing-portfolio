@@ -1,0 +1,31 @@
+.studio-intro { padding-block: 3rem 1.5rem; }
+.studio-intro h1 { font-size: clamp(2.5rem, 6vw, 5.2rem); }
+.studio-intro .lead { max-width: none; }
+.studio-layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 3rem; }
+.studio-nav { display: flex; flex-direction: column; align-items: stretch; align-self: start; gap: .25rem; padding: .7rem; border-radius: 1.2rem; background: #f5f7fb; }
+.studio-nav button { text-align: left; border: 0; border-radius: .75rem; background: transparent; padding: .55rem .75rem; color: inherit; }
+.studio-nav [aria-current] { color: #174ea6; background: #e0ebff; font-weight: 700; }
+.studio-panel { padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1.5rem; min-width: 0; }
+.record-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; padding-block: .75rem; }
+.record-form label { display: grid; align-content: start; gap: .3rem; font-weight: 600; }
+.record-form input, .record-form select, .record-form textarea, .filter { width: 100%; min-width: 0; border: 1px solid #aab8cb; border-radius: .55rem; background: white; color: inherit; padding: .55rem; font: inherit; }
+.record-form textarea { min-height: 5.5rem; resize: vertical; }
+.record-list { display: grid; gap: .7rem; margin-top: 1.25rem; }
+.record-list .card { padding: 1rem; overflow-wrap: anywhere; }
+.record-list dl { margin: .7rem 0; display: grid; grid-template-columns: minmax(6rem, 1fr) 3fr; gap: .2rem .75rem; }
+.record-list dt { font-weight: 700; }
+.record-list dd { margin: 0; white-space: pre-wrap; }
+.filter { margin-top: 1rem; }
+.studio-panel .actions { gap: .5rem; }
+#notice { margin-top: 1rem; }
+@media (max-width: 43rem) {
+  .studio-layout, .record-form { grid-template-columns: 1fr; }
+  .studio-nav { flex-direction: row; }
+}
+@media print {
+  .site-header, .studio-intro, .studio-nav, .studio-panel .actions, #notice { display: none; }
+  .studio-layout { display: block; }
+  .studio-panel { border: 0; padding: 0; }
+  .record-list .card { break-inside: avoid; }
+}
+.report-heading { margin-top: 1.5rem; }

@@ -1,0 +1,5 @@
+Control,Example evidence,Proposed owner role,Assigned owner,Reviewer,Collection schedule,Period covered,Last collected,Evidence reference,Status,Next action
+Privileged access review,Dated account review and follow-up tickets,IT lead,,,,,,,Example,Confirm accounts in scope
+Security training,Completion export and staff roster,People operations,,,,,,,Example,Confirm expected roster
+Production change review,Change approval and deployment records,Engineering lead,,,,,,,Example,Confirm system of record
+Vendor review,Dated assessment and exception decisions,Security lead,,,,,,,Example,Confirm review owner

@@ -1,0 +1,31 @@
+Day,Channel,Format,Action,Objective,CTA,Status
+1,Internal,Research,Check product claims and primary sources,Accuracy,Approve research,Planned
+2,Internal,SEO,Confirm search intent and article outline,Relevance,Review outline,Planned
+3,Internal,Worksheet,Review fields with a SaaS operator,Usability,Test one row,Planned
+4,Internal,Article,Draft flagship article,Discovery,Review draft,Planned
+5,Internal,Editorial,Review examples and source links,Accuracy,Approve examples,Planned
+6,Internal,Landing page,Check accessibility and download,Conversion,Test worksheet,Planned
+7,Internal,Analytics,Validate events and UTMs,Measurement,Approve tracking,Planned
+8,Website,Article,Launch evidence checklist,Organic discovery,Download worksheet,Planned
+9,LinkedIn,Post,Share ownership launch post,Awareness,Download worksheet,Planned
+10,LinkedIn,Replies,Answer reader questions,Engagement,Read checklist,Planned
+11,Newsletter,Email,Send evidence ownership issue,Consideration,Download worksheet,Planned
+12,Internal,Reporting,Review download and CTA tracking,Measurement,Fix tracking gaps,Planned
+13,Internal,Creative,Prepare access review card,Education,Review creative,Planned
+14,LinkedIn,Post,Share access example post,Consideration,Read checklist,Planned
+15,Internal,Feedback,Log reader questions and examples,Research,Choose FAQ candidates,Planned
+16,Website,Article,Add a verified reader question,Relevance,Download worksheet,Planned
+17,Internal,Video,Record explainer voiceover,Production,Approve recording,Planned
+18,Internal,Video,Edit and caption explainer,Production,Review captions,Planned
+19,YouTube,Video,Publish evidence workflow explainer,Education,Download worksheet,Planned
+20,LinkedIn,Video,Share an excerpt from the explainer,Awareness,Watch explainer,Planned
+21,Internal,Reporting,Review first two weeks of activity,Measurement,Choose a test,Planned
+22,Internal,Creative,Prepare automation post artwork,Education,Approve card,Planned
+23,LinkedIn,Post,Share evidence automation post,Consideration,Download worksheet,Planned
+24,Website,Article,Check mobile CTA placement,Conversion,Test download,Planned
+25,Internal,SEO,Review early search queries,Relevance,Log emerging intent,Planned
+26,Newsletter,Snippet,Recap the access review example,Retention,Read checklist,Planned
+27,LinkedIn,Replies,Collect remaining ownership questions,Research,Ask for feedback,Planned
+28,Internal,Reporting,Export channel and landing metrics,Measurement,Validate figures,Planned
+29,Internal,Editorial,Plan one improvement from feedback,Optimization,Approve next test,Planned
+30,Internal,Reporting,Write campaign readout and next steps,Measurement,Choose next cycle,Planned
