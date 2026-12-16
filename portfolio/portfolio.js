@@ -40,3 +40,18 @@ for (const button of document.querySelectorAll('[data-reel]')) {
 }
 
 player.addEventListener('close', () => frame.removeAttribute('src'));
+
+// Start offscreen reveals only when motion is allowed and the section is reached.
+if ('IntersectionObserver' in window && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const reveal = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('section-arriving');
+      observer.unobserve(entry.target);
+    }
+  }, { rootMargin: '0px 0px -8% 0px' });
+
+  for (const section of document.querySelectorAll('main > section.section')) {
+    if (section.getBoundingClientRect().top >= window.innerHeight) reveal.observe(section);
+  }
+}
