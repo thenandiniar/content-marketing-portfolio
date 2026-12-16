@@ -1,10 +1,6 @@
 # AI-Powered Content Marketing Studio
 
-Open `index.html` directly in a modern browser. Keep the studio and portfolio folders together for shared styling. For a consistent local browser origin, run `python -m http.server 8000` from the outputs directory and visit http://localhost:8000/studio/.
-
-## Live demo
-
-[Open Content Marketing Studio](https://thenandiniar.github.io/content-marketing-portfolio/studio/).
+[Open the live Content Marketing Studio](https://thenandiniar.github.io/content-marketing-portfolio/studio/).
 
 ## Demonstration
 
@@ -19,4 +15,5 @@ Open `index.html` directly in a modern browser. Keep the studio and portfolio fo
 The app stores data in this browser using local storage. Use the same URL and browser profile for the same workspace. JSON download preserves the workspace for offline reference. CSV includes content pipeline and analytics data. There is no in-app restore or external API dependency in this version.
 
 The dashboard, calendar, optional prompt assembly, and report generation are automated. Research, analytics entry, AI submission, editing, and publishing are manual. Analytics starts empty. The copied caption test is a prior production asset.
+
 

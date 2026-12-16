@@ -1,7 +1,5 @@
-# Nandini A R portfolio
+# Nandini A R | Professional Portfolio
 
-Open `index.html` locally or run `python -m http.server 8000` from this directory and visit http://localhost:8000.
+[Open the live portfolio](https://thenandiniar.github.io/content-marketing-portfolio/portfolio/) · [Download the resume](https://thenandiniar.github.io/content-marketing-portfolio/portfolio/resume.pdf)
 
-The preview includes the approved light theme, existing resume and SOC 2 brief, and nine Instagram reel links carried over from the previous portfolio. Instagram playback requires a network connection and depends on Instagram's embed policy. Each reel also has a direct link. The YouTube link leads to the channel while individual video URLs are pending.
-
-To demonstrate the preview, open Featured Projects, read the SOC 2 brief, play a reel from Published Work, and download the resume. Studio demo, campaign package, and source verification are tracked in the parent PROJECT_STATUS.md.
+The portfolio includes published Instagram reels, a YouTube channel link, and links to the working studio and Sprinto campaign. Instagram controls whether embedded playback works, so every reel also links to the original post.
