@@ -14,23 +14,50 @@
   <header class="site-header">
     <a class="brand" href="#main"><span class="mark" aria-hidden="true"></span> thenandiniar</a>
     <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a><a href="#published">Published work</a><a href="#editing-samples">Editing samples</a><a href="#about">About</a><a href="resume.pdf" download>Resume</a>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#published">Published work</a><a href="#contact">Contact</a><a class="nav-resume" href="resume.pdf" download>Resume ↓</a>
     </nav>
   </header>
   <main id="main" class="wrap">
-    <section class="editorial-hero" aria-labelledby="intro">
-      <p class="label">Content marketing · Technology storytelling</p>
-      <h1 id="intro">Nandini <span>A R</span></h1>
-      <div class="editorial-intro">
-        <div class="intro-copy">
-          <p class="lead">I turn technical research into clear stories, useful campaigns, and video content.</p>
-          <div class="actions"><a class="button primary" href="#projects">View selected work</a><a class="button outline" href="resume.pdf" download>Download resume</a></div>
+    <section class="portrait-hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="label">Content marketing &amp; technology storytelling</p>
+        <h1 id="intro">Nandini<br><span>A R</span></h1>
+        <p class="lead">I turn technical topics into stories people can understand, use, and share.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button outline" href="resume.pdf" download>Download resume</a>
         </div>
-        <figure class="editorial-feature">
-          <a href="../campaign/index.html"><img src="campaign-still.webp" width="1280" height="720" alt="Campaign artwork reading Give every control an owner"></a>
-          <figcaption>Selected work · Independent Sprinto campaign</figcaption>
-        </figure>
       </div>
+      <figure class="portrait">
+        <img src="portrait.webp" width="1200" height="1599" alt="Portrait of Nandini A R" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="proof" aria-label="Creator-reported audience figures">
+      <dl class="proof-grid">
+        <div><dt>Instagram reel views</dt><dd>7,904</dd></div>
+        <div><dt>LinkedIn followers</dt><dd>800+</dd></div>
+        <div><dt>Instagram reels published</dt><dd>9</dd></div>
+      </dl>
+      <p class="caption">Creator-reported figures. Instagram views are combined across nine reels.</p>
+    </section>
+
+    <section class="section about-profile" id="about" aria-labelledby="about-heading">
+      <div>
+        <p class="label">About</p>
+        <h2 id="about-heading">From technical research to published work</h2>
+        <p>I’m an AI &amp; ML student at UVCE and the independent creator behind @thenandiniar. I research audience questions, write hooks and scripts, and edit video with production support from OpenAI Codex and Google Antigravity.</p>
+      </div>
+      <dl class="profile-facts">
+        <div>
+          <dt>Education</dt>
+          <dd>University Visvesvaraya College of Engineering (UVCE)<br>Artificial Intelligence and Machine Learning · Class of 2027 · CGPA 7.5</dd>
+        </div>
+        <div>
+          <dt>Skills and tools</dt>
+          <dd>Technical writing, SEO and keyword research, competitor analysis, video editing, Canva, and familiarity with Google Analytics.</dd>
+        </div>
+      </dl>
     </section>
 
     <section class="section" id="projects" aria-labelledby="project-heading">
@@ -58,7 +85,7 @@
       <div class="actions"><a class="button outline" href="https://www.instagram.com/thenandiniar/">Instagram</a><a class="button outline" href="https://www.youtube.com/@thenandiniar">YouTube</a><a class="button outline" href="https://www.linkedin.com/in/thenandiniar/">LinkedIn</a></div>
       <div id="reels" class="reels"></div>
       <noscript><p><a href="https://www.instagram.com/thenandiniar/reels/">Browse all reels on Instagram</a></p></noscript>
-      <p class="caption">Creator-reported figures · Instagram 106 followers and 7,904 combined views across nine reels · LinkedIn 800+ followers · YouTube 7 subscribers and two published videos. Source verification pending.</p>
+      <p class="caption">Creator-reported figures · 106 Instagram followers · 7 YouTube subscribers and two published videos.</p>
     </section>
 
     <section class="section" id="process" aria-labelledby="process-heading">
@@ -84,13 +111,9 @@
       </div>
     </section>
 
-    <section class="section grid" id="about" aria-label="About Nandini">
-      <div><h2>Education</h2><p>University Visvesvaraya College of Engineering (UVCE)<br>Artificial Intelligence and Machine Learning · Class of 2027 · CGPA 7.5</p></div>
-      <div><h2>Skills and tools</h2><p>Technical research, audience and competitor analysis, SEO, keyword research, scripting, video editing, Canva, and familiarity with Google Analytics.</p></div>
-    </section>
     <section class="section contact" id="contact"><h2>Contact</h2><p>Get in touch about content marketing and technology storytelling.</p><a class="button primary" href="mailto:thenandiniar@gmail.com">Email Nandini</a></section>
   </main>
-  <footer class="wrap">Nandini A R · @thenandiniar</footer>
+  <footer class="wrap">Nandini A R · <a href="https://www.instagram.com/thenandiniar/">@thenandiniar</a></footer>
   <dialog id="player" aria-labelledby="player-title">
     <div class="dialog-heading"><h2 id="player-title">Instagram reel</h2><form method="dialog"><button class="button outline">Close</button></form></div>
     <iframe id="frame" title="Instagram reel player" allowfullscreen></iframe>
